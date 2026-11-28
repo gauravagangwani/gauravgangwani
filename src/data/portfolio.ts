@@ -810,12 +810,11 @@ export const PORTFOLIO_DATA = {
       individualContribution:
         "Sole repository author — designed the 5-table PostgreSQL schema (schema.sql), implemented the Supabase data layer (supabase-db.jsx), and built the modular dashboard, inventory, billing, customer, and reporting screens.",
       verifiedOutcomes: [
-        "Deployed publicly on Vercel at inventory-project-alpha-beige.vercel.app.",
-        "Normalized 5-table relational schema supporting HSN codes, GSTINs, JSONB invoice line items, and automatic stock threshold classification.",
+        "Complete 5-table relational PostgreSQL schema (schema.sql) supporting HSN codes, GSTINs, JSONB invoice line items, and automatic stock threshold classification.",
+        "Full async Supabase CRUD layer (supabase-db.jsx) with modular React 19 operational screens.",
       ],
       links: {
         github: "https://github.com/gauravagangwani/Inventory-project-",
-        liveDemo: "https://inventory-project-alpha-beige.vercel.app",
         keyCodeFile: {
           label: "schema.sql",
           url: "https://github.com/gauravagangwani/Inventory-project-/blob/main/schema.sql",
